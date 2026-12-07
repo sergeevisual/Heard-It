@@ -1,8 +1,20 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Heard It</title>
+        <item>
+            <title>1.0.3</title>
+            <pubDate>Mon, 07 Dec 2026 23:55:29 +0500</pubDate>
+            <sparkle:version>30</sparkle:version>
+            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>English</h3><ul><li>Set your appearance, interface language and daily learning goal in the introduction or Settings.</li><li>Practice with a missing word in a verified example when available; your answer is saved in your practice history.</li></ul><h3>Русский</h3><ul><li>Выбери оформление, язык интерфейса и дневную цель при знакомстве или в настройках.</li><li>Практикуйся, вписывая пропущенное слово в проверенном примере, когда он доступен; ответ сохраняется в истории.</li></ul>
+]]></description>
+            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v30/Heard-It-30.zip" length="32051262" type="application/octet-stream" sparkle:edSignature="8AnUHbKw6phnugljDLWGBiuJFx/VI5wCvGjvRXHMerJCf9lxy3jyGVo4TGZQeASsiMqUClA44Yjfjn1ruS+UAQ=="/>
+        </item>
         <item>
             <title>Heard It 1.0.2 · Build 29</title>
             <pubDate>Mon, 07 Dec 2026 19:25:12 +0500</pubDate>
@@ -11,9 +23,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
             <description><![CDATA[<h3>English</h3><ul><li>Phrase rows now respond across the full card in Inbox, Library, Practice, and Archive.</li></ul><h3>Русский</h3><ul><li>Теперь всю карточку слова можно нажать во «Входящих», «Словаре», «Практике» и «Архиве».</li></ul>]]></description>
-            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v29/Heard-It-29.zip" length="31878572" type="application/octet-stream" sparkle:edSignature="Pf8rKDYwiYhGck9IFO+v0UbE0RRvQqYvfChZM4vXfREtbgwP9cwwJB+2OVLDKY5iGoFGLtfiOuKT2FCDhZFQAg=="></enclosure>
+            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v29/Heard-It-29.zip" length="31878572" type="application/octet-stream" sparkle:edSignature="Pf8rKDYwiYhGck9IFO+v0UbE0RRvQqYvfChZM4vXfREtbgwP9cwwJB+2OVLDKY5iGoFGLtfiOuKT2FCDhZFQAg=="/>
         </item>
-<item>
+        <item>
             <title>Heard It 1.0.1 · Build 28</title>
             <pubDate>Mon, 07 Dec 2026 18:59:38 +0500</pubDate>
             <link>https://github.com/sergeevisual/Heard-It/releases/tag/v28</link>
@@ -21,9 +33,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
             <description><![CDATA[<h3>English</h3><ul><li>Fixed the Practice list highlight so it follows the phrase currently open in the review pane.</li><li>Build 28 verifies the signed Sparkle update flow.</li></ul><h3>Русский</h3><ul><li>Исправлена подсветка списка Практики: теперь она следует за открытой фразой.</li><li>Сборка 28 предназначена для проверки подписанного автообновления Sparkle.</li></ul>]]></description>
-            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v28/Heard-It-28.zip" length="31876701" type="application/octet-stream" sparkle:edSignature="+86I3G6de20XZFb57jZDRfzkqgBWp4YlMlNMJuRqqvxKYmgWwmHSdp7I16bd3ENt2Jrr8T89Mzo7SSddJ0/wAw=="></enclosure>
+            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v28/Heard-It-28.zip" length="31876701" type="application/octet-stream" sparkle:edSignature="+86I3G6de20XZFb57jZDRfzkqgBWp4YlMlNMJuRqqvxKYmgWwmHSdp7I16bd3ENt2Jrr8T89Mzo7SSddJ0/wAw=="/>
         </item>
-<item>
+        <item>
             <title>1.0</title>
             <pubDate>Mon, 07 Dec 2026 18:29:15 +0500</pubDate>
             <link>https://github.com/sergeevisual/Heard-It</link>
@@ -32,10 +44,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
             <description><![CDATA[<h3>English</h3><ul><li>Added signed Sparkle updates for macOS.</li><li>Heard It verifies a private local profile backup before offering or installing an update.</li></ul><h3>Русский</h3><ul><li>Добавлены подписанные обновления Heard It для macOS.</li><li>Перед предложением или установкой обновления приложение проверяет локальную резервную копию профиля.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v27/Heard-It-27.zip" length="31880665" type="application/octet-stream" sparkle:edSignature="KD6pmUadkpzUjPNKHAqyqzoqc3Rq0xLgkm6gjCANAdvFZXv2SUUrrgpgf6fO2gdO5HhOIdS5UNRp0m3p1BkeAg=="></enclosure>
+            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v27/Heard-It-27.zip" length="31880665" type="application/octet-stream" sparkle:edSignature="KD6pmUadkpzUjPNKHAqyqzoqc3Rq0xLgkm6gjCANAdvFZXv2SUUrrgpgf6fO2gdO5HhOIdS5UNRp0m3p1BkeAg=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: Yk9orAyvb0FKYxmqVGoVf6tm7Tlwh38b695IksS9+3vdtvLIawsT+VKUQixkJuYBvsl72laFOfiiIkZ8WAdKCQ==
-length: 3997
+</rss>
+<!-- sparkle-signatures:
+edSignature: NYd4krCRXItjnHeMtirlEpsyWLACJSp56Qliqk/BhXZ/zQSWxS0cbTJaT8gYd1VrWupwf+iccSBvBdrr5VBCDg==
+length: 5293
 -->
