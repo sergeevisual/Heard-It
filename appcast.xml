@@ -1,0 +1,21 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Heard It</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Mon, 07 Dec 2026 18:20:57 +0500</pubDate>
+            <link>https://github.com/sergeevisual/Heard-It</link>
+            <sparkle:version>27</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>English</h3><ul><li>Added signed Sparkle updates for macOS.</li><li>Heard It verifies a private local profile backup before offering or installing an update.</li></ul><h3>Русский</h3><ul><li>Добавлены подписанные обновления Heard It для macOS.</li><li>Перед предложением или установкой обновления приложение проверяет локальную резервную копию профиля.</li></ul>
+]]></description>
+            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v27/Heard%20It%2027.zip" length="31880665" type="application/octet-stream" sparkle:edSignature="KD6pmUadkpzUjPNKHAqyqzoqc3Rq0xLgkm6gjCANAdvFZXv2SUUrrgpgf6fO2gdO5HhOIdS5UNRp0m3p1BkeAg=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: QQOoPYqLTeAB6/FUbGAl3Kor1yqDL3Oyw19nY+JLEMJ5lNkqsMEez4GuQSuMtx2yVwJuynLPr87zkYVut15xDg==
+length: 1655
+-->
