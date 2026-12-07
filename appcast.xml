@@ -4,6 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Heard It</title>
         <item>
+            <title>Heard It 1.0.2 · Build 29</title>
+            <pubDate>Mon, 07 Dec 2026 19:25:12 +0500</pubDate>
+            <link>https://github.com/sergeevisual/Heard-It/releases/tag/v29</link>
+            <sparkle:version>29</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>English</h3><ul><li>Phrase rows now respond across the full card in Inbox, Library, Practice, and Archive.</li></ul><h3>Русский</h3><ul><li>Теперь всю карточку слова можно нажать во «Входящих», «Словаре», «Практике» и «Архиве».</li></ul>]]></description>
+            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v29/Heard-It-29.zip" length="31878572" type="application/octet-stream" sparkle:edSignature="Pf8rKDYwiYhGck9IFO+v0UbE0RRvQqYvfChZM4vXfREtbgwP9cwwJB+2OVLDKY5iGoFGLtfiOuKT2FCDhZFQAg=="></enclosure>
+        </item>
+<item>
             <title>Heard It 1.0.1 · Build 28</title>
             <pubDate>Mon, 07 Dec 2026 18:59:38 +0500</pubDate>
             <link>https://github.com/sergeevisual/Heard-It/releases/tag/v28</link>
@@ -26,6 +36,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ZLN8SREHrBUAS6rYOuB0JdP+csqmFf4+qM18YHKM0GxcDDK1OqPjxiWFWtrZ6gQT0jI+G66KKFy2RskbsHc8DQ==
-length: 2916
+edSignature: Yk9orAyvb0FKYxmqVGoVf6tm7Tlwh38b695IksS9+3vdtvLIawsT+VKUQixkJuYBvsl72laFOfiiIkZ8WAdKCQ==
+length: 3997
 -->
