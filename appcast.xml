@@ -4,6 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Heard It</title>
         <item>
+            <title>Heard It 1.0.1 · Build 28</title>
+            <pubDate>Mon, 07 Dec 2026 18:59:38 +0500</pubDate>
+            <link>https://github.com/sergeevisual/Heard-It/releases/tag/v28</link>
+            <sparkle:version>28</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>English</h3><ul><li>Fixed the Practice list highlight so it follows the phrase currently open in the review pane.</li><li>Build 28 verifies the signed Sparkle update flow.</li></ul><h3>Русский</h3><ul><li>Исправлена подсветка списка Практики: теперь она следует за открытой фразой.</li><li>Сборка 28 предназначена для проверки подписанного автообновления Sparkle.</li></ul>]]></description>
+            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v28/Heard-It-28.zip" length="31876701" type="application/octet-stream" sparkle:edSignature="+86I3G6de20XZFb57jZDRfzkqgBWp4YlMlNMJuRqqvxKYmgWwmHSdp7I16bd3ENt2Jrr8T89Mzo7SSddJ0/wAw=="></enclosure>
+        </item>
+<item>
             <title>1.0</title>
             <pubDate>Mon, 07 Dec 2026 18:29:15 +0500</pubDate>
             <link>https://github.com/sergeevisual/Heard-It</link>
@@ -16,6 +26,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ky064xXMG52V8Pkuu40Q1Fce73P4Mthr5bO4ZxrxHFqSTXme2YTcr3ymojhKp3AwAilRfdwbM9iTgvGPFl98Bw==
-length: 1651
+edSignature: ZLN8SREHrBUAS6rYOuB0JdP+csqmFf4+qM18YHKM0GxcDDK1OqPjxiWFWtrZ6gQT0jI+G66KKFy2RskbsHc8DQ==
+length: 2916
 -->
