@@ -6,6 +6,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Heard It</title>
         <item>
+            <title>1.1.0</title>
+            <pubDate>Mon, 07 Dec 2026 22:01:51 GMT</pubDate>
+            <link>https://github.com/sergeevisual/Heard-It/releases/tag/v31</link>
+            <sparkle:version>31</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>English</h3><ul><li>Daily practice starts with an unaided answer. Word, phrase, and exact-example sentence tiles are available as optional hints.</li><li>Practice history records whether an answer was independent, needed a hint, was missed, or used another accepted expression. This is separate from the scheduling rating.</li><li>When a verified example is linked to the exact dictionary meaning, practice can ask for its missing word and optionally let you rebuild the sentence.</li><li>An unfinished practice answer and its hint state survive a restart. Changed imports and library reset keep the previous session in a separate backup.</li><li>The introduction, practice overview, and settings use the Heard It glass visual language with reduced-motion and reduced-transparency support.</li></ul><h3>Русский</h3><ul><li>Ежедневная практика начинается с самостоятельного ответа. Сборка слова, фразы и предложения из точного примера доступна как подсказка.</li><li>История практики отдельно показывает самостоятельный ответ, подсказку, ошибку или принятое альтернативное выражение. Это не смешивается с оценкой интервала повтора.</li><li>Если к значению словаря привязан проверенный пример, задание может предложить восстановить пропущенную словоформу, а затем собрать всё предложение.</li><li>Незавершённый ответ и использованные подсказки сохраняются после перезапуска. Изменяющий импорт и сброс библиотеки переносят прежнюю сессию в отдельную резервную копию.</li><li>Обновлены знакомство, обзор практики и настройки в фирменном стеклянном стиле Heard It; учитываются параметры уменьшения движения и прозрачности.</li></ul>]]></description>
+            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v31/Heard-It-31.zip" length="32304055" type="application/octet-stream" sparkle:edSignature="2+P7wyIzQfCtMoBRW+XzVvPD0E+J5oHVV5Q0B3lNl17Xr2jwD7V/r6fTpB1aqHIfIjiM4b104YTSWNY+udNTBw=="/>
+        </item>
+        <item>
             <title>1.0.3</title>
             <pubDate>Mon, 07 Dec 2026 23:55:29 +0500</pubDate>
             <sparkle:version>30</sparkle:version>
@@ -49,6 +59,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: NYd4krCRXItjnHeMtirlEpsyWLACJSp56Qliqk/BhXZ/zQSWxS0cbTJaT8gYd1VrWupwf+iccSBvBdrr5VBCDg==
-length: 5293
+edSignature: WWU4kAZf7q7hbxi+eNuIOLaGgw9+5zpyNhq1YHIBhslseBy/CUw1xZmlA1nlDPMIiw1MiZdNaHNoDwpNyAwNCw==
+length: 8314
 -->
