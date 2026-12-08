@@ -1,19 +1,17 @@
-<?xml version="1.0" standalone="yes"?>
-<!-- sparkle-sign-warning:
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
--->
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Heard It</title>
-        <item>
+        <item><title>Heard It 1.2.0 · Build 33</title><pubDate>Tue, 08 Dec 2026 18:14:24 +0000</pubDate><link>https://github.com/sergeevisual/Heard-It/releases/tag/v33</link><sparkle:version>33</sparkle:version><sparkle:shortVersionString>1.2.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion><description>&lt;h3&gt;English&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Practice combines due reviews and new meanings, with optional hints and saved sessions.&lt;/li&gt;&lt;li&gt;Offline dictionary, backup and restore, and a two-step reset support your learning library.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Русский&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Общая практика объединяет повторы и новые значения; доступны подсказки и сохранение сессии.&lt;/li&gt;&lt;li&gt;Офлайн-словарь, резервное копирование и сброс с двумя подтверждениями помогают управлять библиотекой.&lt;/li&gt;&lt;/ul&gt;</description><enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v33/Heard-It-33.zip" length="32535012" type="application/octet-stream" sparkle:edSignature="MwxZjl5OfNnrL/0ghXtmzVQgZHUWwW0VqneBQeGmZr1XKHI+zvcPaAqgvlbMTpoVlhpQQgiYeaTQjG/Hr8mdDQ=="></enclosure></item><item>
             <title>1.1.0</title>
             <pubDate>Mon, 07 Dec 2026 22:01:51 GMT</pubDate>
             <link>https://github.com/sergeevisual/Heard-It/releases/tag/v31</link>
             <sparkle:version>31</sparkle:version>
             <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>English</h3><ul><li>Daily practice starts with an unaided answer. Word, phrase, and exact-example sentence tiles are available as optional hints.</li><li>Practice history records whether an answer was independent, needed a hint, was missed, or used another accepted expression. This is separate from the scheduling rating.</li><li>When a verified example is linked to the exact dictionary meaning, practice can ask for its missing word and optionally let you rebuild the sentence.</li><li>An unfinished practice answer and its hint state survive a restart. Changed imports and library reset keep the previous session in a separate backup.</li><li>The introduction, practice overview, and settings use the Heard It glass visual language with reduced-motion and reduced-transparency support.</li></ul><h3>Русский</h3><ul><li>Ежедневная практика начинается с самостоятельного ответа. Сборка слова, фразы и предложения из точного примера доступна как подсказка.</li><li>История практики отдельно показывает самостоятельный ответ, подсказку, ошибку или принятое альтернативное выражение. Это не смешивается с оценкой интервала повтора.</li><li>Если к значению словаря привязан проверенный пример, задание может предложить восстановить пропущенную словоформу, а затем собрать всё предложение.</li><li>Незавершённый ответ и использованные подсказки сохраняются после перезапуска. Изменяющий импорт и сброс библиотеки переносят прежнюю сессию в отдельную резервную копию.</li><li>Обновлены знакомство, обзор практики и настройки в фирменном стеклянном стиле Heard It; учитываются параметры уменьшения движения и прозрачности.</li></ul>]]></description>
-            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v31/Heard-It-31.zip" length="32304055" type="application/octet-stream" sparkle:edSignature="2+P7wyIzQfCtMoBRW+XzVvPD0E+J5oHVV5Q0B3lNl17Xr2jwD7V/r6fTpB1aqHIfIjiM4b104YTSWNY+udNTBw=="/>
+            <description>&lt;h3&gt;English&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Daily practice starts with an unaided answer. Word, phrase, and exact-example sentence tiles are available as optional hints.&lt;/li&gt;&lt;li&gt;Practice history records whether an answer was independent, needed a hint, was missed, or used another accepted expression. This is separate from the scheduling rating.&lt;/li&gt;&lt;li&gt;When a verified example is linked to the exact dictionary meaning, practice can ask for its missing word and optionally let you rebuild the sentence.&lt;/li&gt;&lt;li&gt;An unfinished practice answer and its hint state survive a restart. Changed imports and library reset keep the previous session in a separate backup.&lt;/li&gt;&lt;li&gt;The introduction, practice overview, and settings use the Heard It glass visual language with reduced-motion and reduced-transparency support.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Русский&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Ежедневная практика начинается с самостоятельного ответа. Сборка слова, фразы и предложения из точного примера доступна как подсказка.&lt;/li&gt;&lt;li&gt;История практики отдельно показывает самостоятельный ответ, подсказку, ошибку или принятое альтернативное выражение. Это не смешивается с оценкой интервала повтора.&lt;/li&gt;&lt;li&gt;Если к значению словаря привязан проверенный пример, задание может предложить восстановить пропущенную словоформу, а затем собрать всё предложение.&lt;/li&gt;&lt;li&gt;Незавершённый ответ и использованные подсказки сохраняются после перезапуска. Изменяющий импорт и сброс библиотеки переносят прежнюю сессию в отдельную резервную копию.&lt;/li&gt;&lt;li&gt;Обновлены знакомство, обзор практики и настройки в фирменном стеклянном стиле Heard It; учитываются параметры уменьшения движения и прозрачности.&lt;/li&gt;&lt;/ul&gt;</description>
+            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v31/Heard-It-31.zip" length="32304055" type="application/octet-stream" sparkle:edSignature="2+P7wyIzQfCtMoBRW+XzVvPD0E+J5oHVV5Q0B3lNl17Xr2jwD7V/r6fTpB1aqHIfIjiM4b104YTSWNY+udNTBw=="></enclosure>
         </item>
         <item>
             <title>1.0.3</title>
@@ -21,9 +19,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:version>30</sparkle:version>
             <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>English</h3><ul><li>Set your appearance, interface language and daily learning goal in the introduction or Settings.</li><li>Practice with a missing word in a verified example when available; your answer is saved in your practice history.</li></ul><h3>Русский</h3><ul><li>Выбери оформление, язык интерфейса и дневную цель при знакомстве или в настройках.</li><li>Практикуйся, вписывая пропущенное слово в проверенном примере, когда он доступен; ответ сохраняется в истории.</li></ul>
-]]></description>
-            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v30/Heard-It-30.zip" length="32051262" type="application/octet-stream" sparkle:edSignature="8AnUHbKw6phnugljDLWGBiuJFx/VI5wCvGjvRXHMerJCf9lxy3jyGVo4TGZQeASsiMqUClA44Yjfjn1ruS+UAQ=="/>
+            <description>&lt;h3&gt;English&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Set your appearance, interface language and daily learning goal in the introduction or Settings.&lt;/li&gt;&lt;li&gt;Practice with a missing word in a verified example when available; your answer is saved in your practice history.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Русский&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Выбери оформление, язык интерфейса и дневную цель при знакомстве или в настройках.&lt;/li&gt;&lt;li&gt;Практикуйся, вписывая пропущенное слово в проверенном примере, когда он доступен; ответ сохраняется в истории.&lt;/li&gt;&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v30/Heard-It-30.zip" length="32051262" type="application/octet-stream" sparkle:edSignature="8AnUHbKw6phnugljDLWGBiuJFx/VI5wCvGjvRXHMerJCf9lxy3jyGVo4TGZQeASsiMqUClA44Yjfjn1ruS+UAQ=="></enclosure>
         </item>
         <item>
             <title>Heard It 1.0.2 · Build 29</title>
@@ -32,8 +30,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:version>29</sparkle:version>
             <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>English</h3><ul><li>Phrase rows now respond across the full card in Inbox, Library, Practice, and Archive.</li></ul><h3>Русский</h3><ul><li>Теперь всю карточку слова можно нажать во «Входящих», «Словаре», «Практике» и «Архиве».</li></ul>]]></description>
-            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v29/Heard-It-29.zip" length="31878572" type="application/octet-stream" sparkle:edSignature="Pf8rKDYwiYhGck9IFO+v0UbE0RRvQqYvfChZM4vXfREtbgwP9cwwJB+2OVLDKY5iGoFGLtfiOuKT2FCDhZFQAg=="/>
+            <description>&lt;h3&gt;English&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Phrase rows now respond across the full card in Inbox, Library, Practice, and Archive.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Русский&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Теперь всю карточку слова можно нажать во «Входящих», «Словаре», «Практике» и «Архиве».&lt;/li&gt;&lt;/ul&gt;</description>
+            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v29/Heard-It-29.zip" length="31878572" type="application/octet-stream" sparkle:edSignature="Pf8rKDYwiYhGck9IFO+v0UbE0RRvQqYvfChZM4vXfREtbgwP9cwwJB+2OVLDKY5iGoFGLtfiOuKT2FCDhZFQAg=="></enclosure>
         </item>
         <item>
             <title>Heard It 1.0.1 · Build 28</title>
@@ -42,8 +40,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:version>28</sparkle:version>
             <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>English</h3><ul><li>Fixed the Practice list highlight so it follows the phrase currently open in the review pane.</li><li>Build 28 verifies the signed Sparkle update flow.</li></ul><h3>Русский</h3><ul><li>Исправлена подсветка списка Практики: теперь она следует за открытой фразой.</li><li>Сборка 28 предназначена для проверки подписанного автообновления Sparkle.</li></ul>]]></description>
-            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v28/Heard-It-28.zip" length="31876701" type="application/octet-stream" sparkle:edSignature="+86I3G6de20XZFb57jZDRfzkqgBWp4YlMlNMJuRqqvxKYmgWwmHSdp7I16bd3ENt2Jrr8T89Mzo7SSddJ0/wAw=="/>
+            <description>&lt;h3&gt;English&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Fixed the Practice list highlight so it follows the phrase currently open in the review pane.&lt;/li&gt;&lt;li&gt;Build 28 verifies the signed Sparkle update flow.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Русский&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Исправлена подсветка списка Практики: теперь она следует за открытой фразой.&lt;/li&gt;&lt;li&gt;Сборка 28 предназначена для проверки подписанного автообновления Sparkle.&lt;/li&gt;&lt;/ul&gt;</description>
+            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v28/Heard-It-28.zip" length="31876701" type="application/octet-stream" sparkle:edSignature="+86I3G6de20XZFb57jZDRfzkqgBWp4YlMlNMJuRqqvxKYmgWwmHSdp7I16bd3ENt2Jrr8T89Mzo7SSddJ0/wAw=="></enclosure>
         </item>
         <item>
             <title>1.0</title>
@@ -52,13 +50,12 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:version>27</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>English</h3><ul><li>Added signed Sparkle updates for macOS.</li><li>Heard It verifies a private local profile backup before offering or installing an update.</li></ul><h3>Русский</h3><ul><li>Добавлены подписанные обновления Heard It для macOS.</li><li>Перед предложением или установкой обновления приложение проверяет локальную резервную копию профиля.</li></ul>
-]]></description>
-            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v27/Heard-It-27.zip" length="31880665" type="application/octet-stream" sparkle:edSignature="KD6pmUadkpzUjPNKHAqyqzoqc3Rq0xLgkm6gjCANAdvFZXv2SUUrrgpgf6fO2gdO5HhOIdS5UNRp0m3p1BkeAg=="/>
+            <description>&lt;h3&gt;English&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Added signed Sparkle updates for macOS.&lt;/li&gt;&lt;li&gt;Heard It verifies a private local profile backup before offering or installing an update.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Русский&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Добавлены подписанные обновления Heard It для macOS.&lt;/li&gt;&lt;li&gt;Перед предложением или установкой обновления приложение проверяет локальную резервную копию профиля.&lt;/li&gt;&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v27/Heard-It-27.zip" length="31880665" type="application/octet-stream" sparkle:edSignature="KD6pmUadkpzUjPNKHAqyqzoqc3Rq0xLgkm6gjCANAdvFZXv2SUUrrgpgf6fO2gdO5HhOIdS5UNRp0m3p1BkeAg=="></enclosure>
         </item>
     </channel>
-</rss>
-<!-- sparkle-signatures:
-edSignature: WWU4kAZf7q7hbxi+eNuIOLaGgw9+5zpyNhq1YHIBhslseBy/CUw1xZmlA1nlDPMIiw1MiZdNaHNoDwpNyAwNCw==
-length: 8314
+</rss><!-- sparkle-signatures:
+edSignature: iqzKYjgyIDJz39QwFaPSVatHWCDnd917UAsLDjYokcy8apBDD9+NP12z7fCDf9kb250pRD2hHzsf4HF2C6SOAw==
+length: 10210
 -->
