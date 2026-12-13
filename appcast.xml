@@ -6,6 +6,43 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Heard It</title>
         <item>
+            <title>Heard It 1.3.0 · Build 43 · Beta</title>
+            <pubDate>Mon, 14 Dec 2026 00:32:20 +0500</pubDate>
+            <link>https://github.com/sergeevisual/Heard-It/releases/tag/v43</link>
+            <sparkle:version>43</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Heard It 1.3.0 · Build 43 · Beta
+
+## English
+
+This beta improves the offline dictionary and the journey from saving an expression to practising it in context.
+
+- Search recognises more everyday expressions, spelling variants and selected word forms in context. Results distinguish confirmed matches from suggestions.
+- Choose meanings and examples for a saved phrase. Dictionary examples indicate their source and whether they are linked to a particular meaning or matched by word form.
+- Practice keeps independent and assisted attempts distinct and can revisit eligible meanings in another context.
+- Library, Inbox and Archive retain personal entries and meaning-level practice progress. Backups and profile migration help preserve saved data when updating.
+- Before an existing library file is replaced, a private copy of its previous contents is retained. The Library menu can import these copies. This is a library snapshot, not a complete profile backup.
+- A legacy folder containing only an unused lock file no longer triggers the multiple-library warning.
+
+**Beta notes:** Context matching can still suggest an incorrect meaning for some sentences, so check the meaning and example before saving. Automatic library snapshots preserve the previous library before a later change; they do not include settings, saved edit drafts or an unfinished practice session. Export a separate backup before updating. Editing a selected dictionary example throughout the learning journey is planned. This build is ad-hoc signed and is not notarized by Apple. Requires macOS 27.2 or later.
+
+## Русский
+
+В этой бета-версии улучшены офлайн-словарь и путь от сохранения выражения до практики в контексте.
+
+- Поиск распознаёт больше повседневных выражений, вариантов написания и некоторых словоформ в контексте. Результаты различают подтверждённые совпадения и предположения.
+- Для сохранённой фразы можно выбрать значения и примеры. У словарных примеров указан источник и то, привязан ли пример к конкретному значению или найден по форме слова.
+- Практика различает самостоятельные ответы и ответы с подсказкой и может возвращать подходящие значения в другом контексте.
+- Библиотека, Inbox и архив сохраняют личные записи и прогресс по отдельным значениям. Резервные копии и перенос профиля помогают сохранить данные при обновлении.
+- Перед заменой существующего файла библиотеки приложение сохраняет закрытую копию прежних данных. Такие копии можно импортировать из меню библиотеки. Это копия библиотеки, а не полного профиля.
+- Старая папка с одним неиспользуемым файлом блокировки больше не вызывает предупреждение о нескольких библиотеках.
+
+**О бета-версии:** Иногда поиск в контексте предлагает неверное значение, поэтому перед сохранением проверьте значение и пример. Автоматические копии библиотеки сохраняют её предыдущее состояние перед следующим изменением; настройки, черновики правок и незавершённая практика в них не входят. Перед обновлением экспортируйте отдельную резервную копию. Редактирование выбранного словарного примера на всех этапах обучения запланировано. Сборка подписана ad-hoc и не нотарифицирована Apple. Требуется macOS 27.2 или новее.
+]]></description>
+            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v43/Heard-It-43.zip" length="33504114" type="application/octet-stream" sparkle:edSignature="Qhy3p96YFPQgxJI9u60dQ5phUwXb5OQN7v0iN6EvVFTOXgV5upKO7G3l/kcQRSh9vR2qtFXYUhozQVdrwBuuAA=="/>
+        </item>
+        <item>
             <title>1.3.0</title>
             <pubDate>Fri, 11 Dec 2026 02:01:33 +0500</pubDate>
             <sparkle:version>34</sparkle:version>
@@ -119,6 +156,6 @@ This is a beta build. Some live interaction, accessibility and update scenarios 
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: cuTTzEJ9NC+imjILFc3yxXQmJLfcjnsfB2j5eKTRQS4dm46+VYiyRUGJH74OhFXFmdmu+b+N8Vrg2cLZTuwLBA==
-length: 13996
+edSignature: TBncfEWqW9pdRa7A0LEtrjZYvhbDy3I19SuGUqsQhNZiqzMUUx+5V53+OaA1t/+2ZNDwdZTNbwETF1m+vF6lAw==
+length: 19244
 -->
