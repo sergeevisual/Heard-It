@@ -6,6 +6,41 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Heard It</title>
         <item>
+            <title>Heard It 1.3.0 · Build 51 · Beta</title>
+            <pubDate>Mon, 21 Dec 2026 16:43:25 +0500</pubDate>
+            <link>https://github.com/sergeevisual/Heard-It/releases/tag/v51</link>
+            <sparkle:version>51</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Heard It 1.3.0 · Build 51 · Beta
+
+## English
+
+This beta introduces an interactive introduction and improves the safety of personal libraries and backups. It also refines the app’s light and scrolling effects.
+
+- **Learn by doing.** A guided sample takes you through saving a phrase, choosing a meaning and practising. The sample is separate from your library. You can skip the introduction or revisit a chapter later.
+- **Clearer practice.** The sample distinguishes independent answers from answers with a hint, including when you go back and change a rating. Compact practice controls are easier to read.
+- **More dependable recovery.** Backups and recovery points provide additional protection for phrases, edits and practice data. Partial recovery exports can include preserved damaged files, with their limitations shown during recovery.
+- **Safer imports and library choices.** The app checks reviewed copies for changes and protects existing settings and practice data when importing missing phrases. Where a library cannot be opened, recovery options help preserve its original files.
+- **Visual refinements.** Softer background lighting and scroll transitions reduce visible dark bands. Tutorial highlights follow the shape of the selected control.
+
+**Beta notes.** Some contextual dictionary suggestions may still be incorrect, so review the meaning and example before saving. Before updating, export a backup of your library and keep it somewhere safe. The interface may wrap text awkwardly at larger text sizes. This build is ad-hoc signed and is not notarized by Apple. Requires macOS 27.2 or later.
+
+## Русский
+
+В этой бета-версии появилось интерактивное знакомство с приложением, усилена защита личной библиотеки и резервных копий, а также доработаны свечение и прокрутка.
+
+- **Знакомство на примере.** Интерактивный тур показывает, как сохранить фразу, выбрать значение и перейти к практике. Пример отделён от вашей библиотеки. Знакомство можно пропустить или позже повторить отдельную главу.
+- **Более понятная практика.** Пример различает самостоятельные ответы и ответы с подсказкой, в том числе при возврате назад и изменении оценки. Элементы управления в компактном окне стали читаемее.
+- **Надёжнее восстановление.** Резервные копии и точки восстановления дополнительно защищают фразы, правки и данные практики. Экспорт частичной копии может включать сохранённые повреждённые файлы, а ограничения показываются при восстановлении.
+- **Безопаснее импорт и выбор библиотеки.** Приложение проверяет, не изменилась ли просмотренная копия, и защищает существующие настройки и данные практики при импорте недостающих фраз. Если библиотека не открывается, варианты восстановления помогают сохранить исходные файлы.
+- **Визуальные улучшения.** Доработаны фоновое свечение и переход при прокрутке, чтобы убрать заметные тёмные полосы. Обводка в обучении повторяет форму выделенного элемента.
+
+**О бета-версии.** Контекстный поиск иногда предлагает неверное значение, поэтому перед сохранением проверяйте значение и пример. Перед обновлением экспортируйте резервную копию библиотеки и сохраните её в надёжном месте. При увеличенном размере текста некоторые подписи могут переноситься некорректно. Сборка подписана ad-hoc и не нотарифицирована Apple. Требуется macOS 27.2 или новее.
+]]></description>
+            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v51/Heard-It-51.zip" length="34936528" type="application/octet-stream" sparkle:edSignature="y8vAaNsaEXRZ6sM4jdooH9LRu0TB5UgqWgS2nRHj8g8uK1qhwGBGvWrFLnb2UD7O5ARG0CiNwMVUqiUDw2mjDQ=="/>
+        </item>
+        <item>
             <title>Heard It 1.3.0 · Build 43 · Beta</title>
             <pubDate>Mon, 14 Dec 2026 00:32:20 +0500</pubDate>
             <link>https://github.com/sergeevisual/Heard-It/releases/tag/v43</link>
@@ -156,6 +191,6 @@ This is a beta build. Some live interaction, accessibility and update scenarios 
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: TBncfEWqW9pdRa7A0LEtrjZYvhbDy3I19SuGUqsQhNZiqzMUUx+5V53+OaA1t/+2ZNDwdZTNbwETF1m+vF6lAw==
-length: 19244
+edSignature: 9jaGQLSjp9VUX5iFuB9QZIw68Sr8Pl0b+dNIZT768W7hGjFgxYCY5/KEu/YRgcmtHuJkYaCStolc429eiCtfBQ==
+length: 24710
 -->
