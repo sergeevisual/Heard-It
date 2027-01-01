@@ -4,6 +4,37 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Heard It</title>
         <item>
+            <title>Heard It 1.3.0 · Build 53 · Beta</title>
+            <pubDate>Sat, 02 Jan 2027 01:18:36 +0500</pubDate>
+            <link>https://github.com/sergeevisual/Heard-It/releases/tag/v53</link>
+            <sparkle:version>53</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## English
+
+**Heard It 1.3.0 · Build 53 · Beta**
+
+- Library Connection now lets compatible local MCP clients search and edit phrases, meanings, examples and practice participation in batches, with history and undo.
+- To allow direct edits, enable **Edit library** once under **Settings → Extensions → Library Connection**. Your previous read and add settings carry over. Reconnect your MCP client to discover the new tools.
+- Personal examples can appear in practice with their translations. Existing study progress and library data carry over when updating.
+- Activity records changes to learning settings as well as library edits. Eligible changes can be undone for seven days.
+
+Requires macOS 27.2 or later and Apple silicon. This beta is ad-hoc signed and is not notarized by Apple.
+
+## Русский
+
+**Heard It 1.3.0 · Сборка 53 · Бета**
+
+- Через подключение библиотеки совместимые локальные MCP-клиенты могут искать и пакетно менять фразы, значения, примеры и участие в практике. Доступны история и отмена.
+- Для прямых правок один раз включите **Edit library** в **Settings → Extensions → Library Connection**. Прежние разрешения на чтение и добавление сохраняются. Переподключите MCP-клиент, чтобы он увидел новые команды.
+- Личные примеры с переводом могут показываться в практике. Существующая библиотека и учебный прогресс сохраняются при обновлении.
+- История включает изменения настроек обучения и библиотеки. Подходящие операции можно отменить в течение семи дней.
+
+Требуются macOS 27.2 или новее и Apple silicon. Бета-версия подписана ad-hoc и не прошла нотариализацию Apple.
+]]></description>
+            <enclosure url="https://github.com/sergeevisual/Heard-It/releases/download/v53/Heard-It-53.zip" length="33422175" type="application/octet-stream" sparkle:edSignature="pO9FEBRJgu5TzYDa2hGoZjBxsgr1YZLkJp0VZdoiYsCQ3+iAYr5+v0LS7Jvi/3rz6N+gdq9t08sMN3opdE/RBQ=="></enclosure>
+        </item>
+        <item>
             <title>Heard It 1.3.0 · Build 52 · Beta</title>
             <pubDate>Thu, 31 Dec 2026 23:29:44 +0500</pubDate>
             <link>https://github.com/sergeevisual/Heard-It/releases/tag/v52</link>
@@ -223,6 +254,6 @@ This is a beta build. Some live interaction, accessibility and update scenarios 
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 9OuYNHBeLr4s5pZ2IHYe3vEwrFKK/yiCpE2cIz19b+vyuNhI5xw0AakgG4Xiy6LrhAynYxIOUsgnxPCJHd8LDw==
-length: 29278
+edSignature: j+mENsLkUSe/I63LbePyFHGL4fYvRjOxwTdNWvLliHeiQmhxmsmDhxID2bBS9r9MCZ9Fj4A/qGpUnp/Fw/poBQ==
+length: 32224
 -->
